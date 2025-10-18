@@ -1,0 +1,880 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+
+.ota{
+
+   
+}
+header{
+    width: 100%;
+    min-height: 100vh;
+    background-color: #002D2D;
+}
+
+.biyusse{
+    width: 100%;
+    min-height: 58px;
+    display: flex;
+    background-color: #A5E3B9;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    font-size: 22px;
+    color: black;
+}
+
+.future{
+    width: 100%;
+    height: 80px;
+    background-color: #002D2D;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding-left: 130px;
+    color: white;
+    font-size: 16px;
+}
+
+.pp{
+    margin-left: -30px;
+}
+
+.oxiri{
+    display: flex;
+    margin-left: 250px;
+    gap: 50px;
+    font-size: 17px;
+    margin-top: 40px;
+}
+
+.ppp{
+    width: 10px;
+    height: 4ex;
+    margin-left: -40px;
+}
+
+.trial{
+    width: 146px;
+    height: 48px;
+    border-radius: 4px;
+    border: 2px solid  #0e4e3e;
+    background-color: #008060;
+    color: white;
+    margin-top: -14px;
+    font-size: 16px;
+    margin-left: 20px;
+}
+
+.trial:active{
+ scale: 1.2;
+ border: 2.5px solid black;
+ background-color: #33a0be;
+ color: black;
+ box-shadow: 1px 1px 15px 5px white;
+}
+
+.header-main{
+    width: 100%;
+    height: 590px;
+    display: flex;
+}
+
+.header-main .xxx1 h1{
+    width: 482px;
+    height: 172px;
+    font-size: 58px;
+    color: white;
+    margin-top: 40px;
+    margin-left: 100px;
+}
+
+.header-main .xxx1 h5{
+    width: 353px;
+    height: 24px;
+    font-size: 18px;
+    color: white;
+    margin-left: 101.5px;
+    margin-top: 70px;
+}
+
+.header-main .xxx1 .input{
+width: 310px;
+height: 51px;
+border-radius: 4px;
+border: 2px solid black;
+margin-left: 89px;
+margin-top: 40px;
+color: black;
+padding-left: 20px;
+padding-bottom: 10px;
+font-size: 15px;
+}
+
+.header-main .xxx1 .input:active{
+    scale: 1.1;
+    box-shadow: 1px 1px 15px 5px white;
+    background-color: #08c1f4;
+    color: white;
+    font-size: 18px;
+}
+
+.header-main .xxx1 button{
+width: 162px;
+height: 52px;
+border-radius: 4px;
+border: 2px solid black;
+position: absolute;
+top: 484px;
+left: 450px;
+color: black;
+font-size: 15px;
+background-color: #008060;
+color: white;
+padding-bottom: 6px;
+font-size: 16px;
+}
+
+.header-main .xxx1 button:active{
+    scale: 1.2;
+    box-shadow: 1px 1px 15px 5px white;
+    background-color: aqua;
+    color: black;
+    font-size: 17px;
+}
+
+.header-main .xxx1 p{
+    width: 544px;
+    height: 36px;
+    font-size: 15px;
+    color: #FFFFFF;
+    margin-top: 50px;
+    margin-left: 92px;
+}
+
+.header-main .xxx2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-main .xxx2 .classs{
+    width: 640px;
+    margin-top: 30px;
+    margin-left: 220px;
+}
+
+.header-main .xxx2 .doira{
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 400px;
+    left: 1130px;
+}
+
+.header-main .xxx2 .doira:active{
+    scale: 1.2;
+    box-shadow: 1px 1px 15px 5px white;
+    background-color: aqua;
+    color: black;
+    border: 4px dashed black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-main .xxx2 .doira .mal{
+   width: 15px;
+   height: 15px;
+   margin-top: 43px;
+   margin-left: 46px;
+}
+
+.main-top{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main-top .ban{
+    width: 936px;
+    height: 360px;
+    padding: 64px 80px;
+   position: relative;
+   left: -180px;
+   top: 20px;
+    font-size: 60px;
+    line-height: 62px;
+    letter-spacing: 1px;
+}
+
+.main-top .box{
+    width: 1152px;
+    height: 564px;
+    background-color: #799102;
+    border-radius: 30px;
+    position: relative;
+   top: 40px;
+    margin-top: 50px;
+    margin-left: -10px;
+}
+
+.main-top .box .htue{
+    color: white;
+    font-size: 29px;
+    line-height: 32px;
+    padding: 60px 70px;
+}
+
+.main-top .box h3{
+     color: white;
+    font-size: 22px;
+    line-height: 32px;
+    position: relative;
+    top: -50px;
+    left: 70px;
+}
+
+.cards{
+    display: flex;
+    gap: 0px;
+    margin-left: 0;
+}
+
+
+.main-main .chiziq{
+    width: 360px;
+    height: 3px;    
+    border: 2px solid black;
+    margin-left: 174px;
+    margin-top: 140px;
+}
+
+.main-main .store h1{
+    width: 141px;
+    height: 32px;
+    font-size: 24px;
+    color: black;
+    margin-top: 40px;
+    margin-left: 174px; 
+}
+
+.main-main .store p{
+    width: 360px;
+    height: 72px;
+    font-size: 16px;
+      margin-top: 20px;
+    margin-left: 174px;
+}
+
+.main-main .store h5{
+    font-size: 16px;
+    line-height: 24px;
+    color: #008060;
+     margin-top: 20px;
+    margin-left: 174px;
+}
+
+.main-main .store .strel{
+   position: relative;
+   top: -20px;
+    margin-left: 360px;
+}
+
+
+
+
+
+.main-main1 .chiziq{
+    width: 360px;
+    height: 3px;    
+    border: 2px solid black;
+    margin-left: 40px;
+    margin-top: 140px;
+}
+
+.main-main .store .manal{
+    width: 141px;
+    height: 32px;
+    font-size: 24px;
+    color: black;
+    margin-top: 40px;
+    margin-left: 40px; 
+}
+
+.main-main .store .ppp{
+    width: 360px;
+    height: 72px;
+    font-size: 16px;
+      margin-top: 20px;
+    margin-left: 40px;
+}
+
+.main-main .store .h555{
+    font-size: 16px;
+    line-height: 24px;
+    color: #008060;
+     margin-top: 20px;
+    margin-left: 40px;
+}
+
+.main-main .store .strel1{
+   position: relative;
+   top: -20px;
+    margin-left: 240px;
+}
+
+
+
+
+
+
+.main-main1 .chiziq{
+    width: 360px;
+    height: 3px;    
+    border: 2px solid black;
+    margin-left: 40px;
+    margin-top: 140px;
+}
+
+.main-main .store .aaa{
+    width: 141px;
+    height: 32px;
+    font-size: 24px;
+    color: black;
+    margin-top: 40px;
+    margin-left: 40px; 
+}
+
+.main-main .store .a1{
+    width: 360px;
+    height: 72px;
+    font-size: 16px;
+      margin-top: 20px;
+    margin-left: 40px;
+}
+
+.main-main .store .a2{
+    font-size: 16px;
+    line-height: 24px;
+    color: #008060;
+    margin-top: 20px;
+    margin-left: 40px;
+}
+
+.main-main .store .strel2{
+   position: relative;
+   top: -20px;
+    margin-left: 240px;
+}
+
+
+.main-b{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    position: relative;
+    top: -300px;
+}
+
+.main-b .bnaan{
+    width: 300px;
+    height: 80px;
+    font-size: 30px;
+    color: #212326;
+   position: relative;
+   top: 200px;
+   left: 160px;
+}
+
+.sorry1 h5:active{
+width: 240px;
+height: 48px;
+background-color: aqua;
+border-radius: 20px;
+display: flex;
+align-items: center;
+justify-content: center;
+color: white;
+border: 2px dashed black;
+}
+
+.main-b p{
+    width: 394px;
+    height: 96px;
+    font-size: 19px;
+    margin-top: 310px;
+    margin-left: -140px;
+}
+
+.main-b h5{
+    color: #008060;
+    font-size: 19px;
+    margin-top: 460px;
+    margin-left: -390px;
+}
+
+.axlat{
+width: 18px;
+height: 10px;
+position: relative;
+top: -17px;
+left: -200px;
+
+}
+
+.sorry{
+    width: 540px;
+    height: 545px;
+    position: relative;
+    top: 98px;
+    left: 280px;
+}
+
+.main-main1{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-main1 .umj{
+    width: 736px;
+    min-height: 572px;
+    position: relative;
+    top: -200px;
+    left: 100px;
+}
+
+.main-main1 .maina h1{
+    width: 279px;
+    height: 80px;
+    font-size: 30px;
+    line-height: 40px;
+    font-weight: 400;
+    position: relative;
+    top: -670px;
+    left: 880px;    
+}
+
+.main-main1 .maina p{
+    width: 330px;
+    height: 96px;
+    font-size: 17.5px;
+    color: #6B7177;
+    line-height: 24px;
+    font-weight: 400;
+    position: relative;
+    top: -640px;
+    left: 880px;
+}
+
+.main-main1 .butn{
+    width: 210px;
+    height: 50px;
+    display: flex;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    font-size: 21px;
+    color: #008060;
+    position: relative;
+    top: -600px;
+    left: 880px;
+}
+
+.main-main1 .butn:active{
+    scale: 1.2;
+    background-color: aqua;
+    border-radius: 30px;
+    border: 2px dashed black;
+}
+
+.main-main2{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    top: -240px;
+    display: flex;
+}
+
+.main-top1{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left: 120px;
+}
+
+.main-main2 .main-top1 h4{
+    width: 414px;
+    height: 32px;
+    color: #212326;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 400;
+    position: relative;
+    top: 60px;
+    left: 100px;
+}
+
+.main-main2 .main-top1 h1{
+    width: 672px;
+    min-height: 144px;
+    color: black;
+    font-size: 36px;
+    line-height: 48px;
+    font-weight: 400;
+    position: relative;
+    left: 90px;
+    top: 120px;
+}
+
+.main-main2 .main-top1 h5{
+    width: 230px;
+    min-height: 24px;
+    color: black;
+    font-size: 17px;
+    line-height: 24px;
+    font-weight: 400;
+    position: relative;
+    top: 200px;
+    left: 90px;
+}
+
+.main-main2 .main-top1 h5:active{
+    width: 270px;
+    height: 40px;
+      scale: 1.2;
+    background-color: aqua;
+    border-radius: 30px;
+    border: 2px dashed black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-main2 .imga{
+    width: 360px;
+    height: 399px;
+    position: relative;
+    top: 40px;
+    left: 250px;
+}
+
+.main-main2 .aqa{
+    width: 48px;
+    height: 48px;
+    background-color: black;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    top: 500px;
+    left: -820px;
+}
+
+.main-main2 .aqa:active{
+    scale: 1.5;
+    background-color: aqua;
+    border: 2px dashed black;
+}
+
+.main-main2 .baqa{
+    width: 48px;
+    height: 48px;
+    background-color: black;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    top: 455px;
+    left: -740px;
+}
+
+.main-main2 .baqa:active{
+    scale: 1.5;
+    background-color: aqua;
+    border: 2px dashed black;
+}
+
+.main-bush{
+    width: 100%;
+    min-height: 100vh;
+     display: flex;
+     position: relative;
+     top: -170px;
+}
+
+.main-bush .suzlar{
+    width: 50%;
+    min-height: 100vh;
+    background-color: #FBF7ED;
+
+}
+
+.main-bush .yurl-img{
+    width: 50%;
+    min-height: 100vh;
+}
+
+.main-bush .suzlar h1{
+    width: 398px;
+    min-height: 120px;
+    font-size: 44px;
+    line-height: 60px;
+    font-weight: 400;
+    color: #212326;
+    position: relative;
+    top: 89px;
+    left: 120px;
+    
+}
+
+.main-bush .suzlar .cards{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.main-bush .suzlar .card{
+    width: 350px;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    top: 160px;
+}
+
+.main-bush .suzlar .cards .card .card-min{
+    font-size: 18px;
+    line-height: 24px;
+    font-weight: 400;
+    position: relative;
+    top: 20px;
+    left: -80px;
+    color: black;
+}
+
+.main-bush .suzlar .cards .card p{
+    width: 252px;
+    height: 72px;
+    font-size: 19px;
+    color: #6B7177;
+    line-height: 24px;
+    font-weight: 400;
+    position: relative;
+    top: 50px;
+}
+
+.main-bush .suzlar .cards .card h4{
+    font-size: 19px;
+    line-height: 24px;
+    font-weight: 400;
+    color: #008060;
+    position: relative;
+    top: 100px;
+    left: -100px;
+}
+
+.main-bush .suzlar .cards .card .png7{
+    position: relative;
+    top: 85px;
+    left: -60px;
+}
+
+.h11{
+    width: 409px;
+    height: 48px;
+    font-size: 36px;
+    line-height: 48px;
+    font-weight: 400;
+    color: #212326;
+    position: relative;
+    top: 20px;
+    left: 590px;
+}
+
+.h44{
+    width: 925px;
+    min-height: 38px;
+    color: #6B7177;
+    font-size: 20px;
+    line-height: 38px;
+    font-weight: 400;
+    position: relative;
+    top: 60px;
+    left: 310px;
+}
+
+.butttn10{
+width: 162px;
+height: 52px;
+background-color: #008060;
+color: white;
+border-radius: 4px;
+display: flex;
+justify-content: center;
+align-items: center;
+position: relative;
+top: 150px;
+left: 690px;
+}
+
+.butttn10:active{
+    scale: 1.2;
+    background-color: aqua;
+    color: black;
+    border-radius: 15px;
+    border: 2px dashed black;
+    box-shadow: 1px 1px 20px 6px black;
+}
+
+.futral{
+    width: 1522px;
+    height: 950px;
+    background-color: #004C3F;
+    position: relative;
+    top: 300px;
+}
+
+.futral .futr-top{
+    display: flex;
+    gap: 40px;
+    color: white;
+    font-size: 19px;
+    line-height: 70px;
+    font-weight: 400;
+    position: relative;
+    top: 20px;
+    left: 82px;
+}
+
+.kerak{
+    width: 650px;
+    background-color: #1e6559;
+    position: relative;
+    left: 78px;
+    top: 20px;
+}
+
+.futr1{
+    font-size: 16px;
+    color: white;
+    line-height: 50px;
+    position: relative;
+    top: 40px;
+    left: 82px;
+}
+
+.futr2{
+    display: flex;
+    flex-direction: column;
+    line-height: 50px;
+    font-weight: 400;
+    color: white;
+    font-size: 16px;
+    position: relative;
+    top: -160px;
+    left: 267px;
+}
+
+.futr3{
+    display: flex;
+    flex-direction: column;
+    line-height: 50px;
+    font-weight: 400;
+    color: white;
+    font-size: 16px;
+    position: relative;
+    top: -360px;
+    left: 453px;
+    font-size: 16px;
+}
+
+.futr-main{
+    display: flex;
+    gap: 160px;
+    color: white;
+    font-size: 19px;
+    position: relative;
+    top: -610px;
+    left: 760px;
+}
+
+.futr4{
+    display: flex;
+    flex-direction: column;
+    line-height: 50px;
+    font-weight: 400;
+    color: white;
+    font-size: 16px;
+    position: relative;
+    top: -580px;
+    left: 760px;
+    font-size: 16px;
+}
+
+.futr5{
+    display: flex;
+    flex-direction: column;
+     line-height: 50px;
+    font-weight: 400;
+    color: white;
+    font-size: 16px;
+    position: relative;
+    top: -730px;
+    left: 999px;
+    font-size: 16px;
+}
+
+.futr6{
+     display: flex;
+    flex-direction: column;
+     line-height: 50px;
+    font-weight: 400;
+    color: white;
+    font-size: 16px;
+    position: relative;
+    top: -1280px;
+    left: 1219px;
+    font-size: 16px;
+}
+
+.chiziq1{
+    
+    min-height: 1px;
+    background-color: #1e6559;
+    position: relative;
+    top: -1100px;
+}
+
+.soshals{
+    display: flex;
+    gap: 26px;
+    position: relative;
+    top: -1020px;
+    left: 82px;
+}
+
+.hujum{
+    display: flex;
+    gap: 29px;
+    color: white;
+    font-size: 22px;
+    line-height: 10px;
+    font-weight: 400;
+    position: relative;
+    top: -1007px;
+    left: 1002px;
+}
+
